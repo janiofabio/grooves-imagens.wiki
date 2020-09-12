@@ -1,0 +1,1 @@
+![](file:///Users/janio/Documents/PLATAFORMAS/MUSICA/bbb%20grooves/fiveicon/logoteste-grooves.png)
